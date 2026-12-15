@@ -38,6 +38,11 @@ function App({language}: {language: Language}) {
               eragonas5@gmail.com
             </a>
           </div>
+          <div className="icon" data-img="letter">
+            <a target="_blank" href="mailto:andrius.simanaitis@ktu.edu">
+              andrius.simanaitis@ktu.edu
+            </a>
+          </div>
           <div className="icon" data-img="cursor">
             <a target="_blank" href="https://andriaus.lt" className="external">
               andriaus.lt
@@ -50,13 +55,13 @@ function App({language}: {language: Language}) {
       </header>
       <article>
         <h2>{dictionary.experience[language]}</h2>
-        <div className="row">
-          <div>
-            <h3>{dictionary.rideshare[language]}</h3>
-            <div className="info">{dictionary.rideshareInfo[language]}</div>
-          </div>
-          <div className="date">2026-07 – {dictionary.present[language]}</div>
-        </div>
+        {/*<div className="row">*/}
+        {/*  <div>*/}
+        {/*    <h3>{dictionary.rideshare[language]}</h3>*/}
+        {/*    <div className="info">{dictionary.rideshareInfo[language]}</div>*/}
+        {/*  </div>*/}
+        {/*  <div className="date">2026-07 – {dictionary.present[language]}</div>*/}
+        {/*</div>*/}
         <div className="row">
           <div>
             <h3>{dictionary.websiteAdministrator[language]}</h3>

@@ -77,8 +77,8 @@ const dictionary: Record<DictionaryKeys, Record<Language, string>> = {
     en: 'Bachelor’s Degree in Software Systems (programų sistemos)',
   },
   bachelorInfo: {
-    lt: 'Studijas sustabdęs, liko paskutinis pusmetis.',
-    en: 'Studies temporarily suspended (only the last semester is left).',
+    lt: 'Baigiamojo kurso studentas.',
+    en: 'Final semester student.',
   },
   secondaryEducation: {
     lt: 'Vidurinis išsilavinimas',
