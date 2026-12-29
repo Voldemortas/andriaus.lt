@@ -97,7 +97,7 @@ function App({language}: {language: Language}) {
         </div>
       </article>
       <article>
-        <h2>Asmeniniai projektai</h2>
+        <h2>{dictionary.projects[language]}</h2>
         <div className="row">
           <div>
             <h3>Kalbynas</h3>
